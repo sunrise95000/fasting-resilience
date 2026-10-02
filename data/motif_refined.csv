@@ -1,0 +1,4 @@
+test,sig_hits,n_sig,bg_hits,n_bg,p
+p53 full (70%),1,12,0,119,0.0916030534351145
+p53 half-sites,0,12,0,119,1.0
+PPARa (70%),0,12,2,119,1.0
