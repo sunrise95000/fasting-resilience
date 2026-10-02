@@ -29,6 +29,13 @@ and *Cdkn1a* — a finding that held up across two independent datasets.
    (FDR 6.2e-11), plus fatty-acid degradation, peroxisome, AMPK and
    glucagon signaling. Downregulated genes enrich for *biosynthesis*
    pathways — the liver switches from building to burning.
+6. **Time-course in a third dataset (GSE24504).** Mouse liver fasted
+   0/12/24/48/72h (FVB strain, custom array — different strain *and*
+   platform from the first two). *Ddit4* rises monotonically across
+   72h: the dose-response. *Cdkn1a* does **not** replicate here (flat
+   at 24h, down at 48–72h) — an honest discrepancy, possibly a strain
+   difference (FVB vs C57BL/6). The mean repair score jumps by 12h and
+   stays elevated but noisy; there is no clean monotonic climb.
 
 ## Repository structure
 
