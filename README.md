@@ -29,7 +29,7 @@ correction: GSE92502 is 6 vs. 6, not 5 vs. 5.
    Map1lc3b, Sqstm1, Ulk1, Atg12*. A single "repair score" (mean
    z-score) separates every fed from every fasted mouse.
 3. **Independent replication.** In GSE92502 (different lab, different
-   platform): *Ddit4* up 1.95 vs 1.94 log2FC, *Cdkn1a* 3.43 vs 3.29 —
+   platform): *Ddit4* up 1.95 vs 2.08 log2FC, *Cdkn1a* 3.43 vs 3.57 —
    near-identical; 10/12 genes significant, 9/12 in the same direction.
 Caveat: probe selection in GSE92502 was optimistic (best probe per gene),
 so replication effect sizes are likely inflated.
