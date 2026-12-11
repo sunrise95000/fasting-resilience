@@ -39,7 +39,7 @@ so replication effect sizes are likely inflated.
    *Ppara* (0.020), *Sesn2* (0.047) — with 95% confidence intervals.
 5. **Unbiased pathway enrichment.** KEGG enrichment on all significant
    genes (no hand-picking): #1 hit is **PPAR signaling**
-   (FDR 6.2e-11), plus fatty-acid degradation, peroxisome, AMPK and
+   (FDR 1.15e-09), plus fatty-acid degradation, peroxisome, AMPK and
    glucagon signaling. Downregulated genes enrich for *biosynthesis*
    pathways — the liver switches from building to burning.
 6. **Time-course in a third dataset (GSE24504).** Mouse liver fasted
